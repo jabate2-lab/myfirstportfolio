@@ -6,4 +6,4 @@ Pages:
     - resume
     - contact
 
-
+https://jabate2-lab.github.io/myfirstportfolio/
