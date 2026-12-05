@@ -10,4 +10,94 @@ navy blue= #232F40
 /* GLOBAL (base) MOBILE FIRST */
 body {
     background-color: #F2F2F2;
+    color: #1D2326;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto;
+}
+
+header {
+    background-color: #232F40;
+    color: #F2F2F2;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+nav {
+    background-color: #590303;
+    padding: 15px;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #F2F2F2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+section {
+    background-color: #9BB5BF;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+section h2 {
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: #232F40;
+}
+
+h3 {
+    font-size: 1.2rem;
+    color: #590303;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+li {
+    line-height: 1.6;
+}
+
+main a {
+    color: #590303;
+}
+
+footer {
+    background-color: #232F40;
+    color: #F2F2F2;
+    text-align: center;
+    padding: 20px;
 }
